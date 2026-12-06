@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-26 19:10+0300\n"
+"PO-Revision-Date: 2026-12-05 21:53+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1111,7 +1111,7 @@ msgstr "Yeni değişken ekle"
 #: KSeExprUI/ErrorMessages.cpp:15
 msgctxt "ErrorMessages|"
 msgid "Expected string or float[d]"
-msgstr "Dizi veya kayan noktalı değer[d] bekleniyordu"
+msgstr "Dizge veya kayan noktalı değer[d] bekleniyordu"
 
 #: KSeExprUI/ErrorMessages.cpp:17
 msgctxt "ErrorMessages|"
@@ -1352,7 +1352,7 @@ msgstr "Parça"
 #: KSeExprUI/ExprAddDialog.cpp:152
 msgctxt "ExprAddDialog|"
 msgid "string"
-msgstr "dizi"
+msgstr "dizge"
 
 #: KSeExprUI/ExprAddDialog.cpp:153
 msgctxt "ExprAddDialog|"
@@ -1367,22 +1367,22 @@ msgstr "dizin"
 #: KSeExprUI/ExprAddDialog.cpp:158
 msgctxt "ExprAddDialog|"
 msgid "String Name"
-msgstr "Dizi Adı"
+msgstr "Dizge Adı"
 
 #: KSeExprUI/ExprAddDialog.cpp:160
 msgctxt "ExprAddDialog|"
 msgid "String Type"
-msgstr "Dizi Türü"
+msgstr "Dizge Türü"
 
 #: KSeExprUI/ExprAddDialog.cpp:162
 msgctxt "ExprAddDialog|"
 msgid "String Default"
-msgstr "Dizi Varsayılansı"
+msgstr "Dizge Varsayılanı"
 
 #: KSeExprUI/ExprAddDialog.cpp:165
 msgctxt "ExprAddDialog|"
 msgid "String"
-msgstr "Dizi"
+msgstr "Dizge"
 
 #: KSeExprUI/ExprBrowser.cpp:299
 msgctxt "ExprBrowser|"
