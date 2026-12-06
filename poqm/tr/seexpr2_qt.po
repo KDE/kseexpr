@@ -2,7 +2,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: \n"
-"PO-Revision-Date: 2026-11-26 17:24+0300\n"
+"PO-Revision-Date: 2026-12-05 21:17+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -1216,7 +1216,7 @@ msgstr "İfadenin ürettiği '%1' türü, istenen '%2' türüyle uyumsuz"
 #, qt-format
 msgctxt "ErrorMessages|"
 msgid "Syntax error near '%1'"
-msgstr "'%1' yakınında sözdizim hatası"
+msgstr "'%1' yakınında söz dizimi hatası"
 
 #: KSeExprUI/ErrorMessages.cpp:55
 #, qt-format
