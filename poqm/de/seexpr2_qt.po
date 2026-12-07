@@ -1,15 +1,17 @@
 # SPDX-FileCopyrightText: 2020-2021 Burkhard Lück <lueck@hube-lueck.de>
+# SPDX-FileCopyrightText: 2026 Alois Spitzbart <spitz234@hotmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: seexpr2_qt\n"
-"PO-Revision-Date: 2021-06-03 07:42+0200\n"
-"Last-Translator: Burkhard Lück <lueck@hube-lueck.de>\n"
+"PO-Revision-Date: 2026-10-26 14:49+0100\n"
+"Last-Translator: Alois Spitzbart <spitz234@hotmail.com>\n"
 "Language-Team: German <kde-i18n-de@kde.org>\n"
 "Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.11.70\n"
 "X-Qt-Contexts: true\n"
 
 #: KSeExpr/ExprBuiltins.cpp:27
@@ -22,11 +24,6 @@ msgstr ""
 "absoluter Wert von x"
 
 #: KSeExpr/ExprBuiltins.cpp:30
-#, fuzzy
-#| msgctxt "builtin|"
-#| msgid ""
-#| "float deg(float angle)\n"
-#| "radians to degrees"
 msgctxt "builtin|"
 msgid ""
 "float deg(float angle)\n"
@@ -36,17 +33,12 @@ msgstr ""
 "Bogenmaß (rad) ín Grad (°)"
 
 #: KSeExpr/ExprBuiltins.cpp:31
-#, fuzzy
-#| msgctxt "builtin|"
-#| msgid ""
-#| "float deg(float angle)\n"
-#| "degrees to radians"
 msgctxt "builtin|"
 msgid ""
 "float rad(float angle)\n"
 "degrees to radians"
 msgstr ""
-"float deg(float winkel)\n"
+"float rad(float winkel)\n"
 "Grad (°) in Bogenmaß (rad)"
 
 #: KSeExpr/ExprBuiltins.cpp:33
@@ -1040,7 +1032,7 @@ msgstr ""
 #: KSeExprUI/ExprAddDialog.cpp:134
 msgctxt "ExprAddDialog|"
 msgid "$u"
-msgstr ""
+msgstr "$u"
 
 #: KSeExprUI/ExprAddDialog.cpp:43
 msgctxt "ExprAddDialog|"
@@ -1086,7 +1078,7 @@ msgstr "10"
 #: KSeExprUI/ExprAddDialog.cpp:69
 msgctxt "ExprAddDialog|"
 msgid "Int"
-msgstr ""
+msgstr "Int"
 
 #: KSeExprUI/ExprAddDialog.cpp:83 KSeExprUI/ExprAddDialog.cpp:106
 msgctxt "ExprAddDialog|"
@@ -1116,7 +1108,7 @@ msgstr "Regenbogen"
 #: KSeExprUI/ExprAddDialog.cpp:139
 msgctxt "ExprAddDialog|"
 msgid "Shades of Gray"
-msgstr ""
+msgstr "Grautöne"
 
 #: KSeExprUI/ExprAddDialog.cpp:140
 msgctxt "ExprAddDialog|"
@@ -1237,7 +1229,7 @@ msgstr "Linear"
 #: KSeExprUI/ExprColorCurve.cpp:423
 msgctxt "ExprColorCurve|"
 msgid "Smooth"
-msgstr ""
+msgstr "Glättung"
 
 #: KSeExprUI/ExprColorCurve.cpp:424
 msgctxt "ExprColorCurve|"
@@ -1252,7 +1244,7 @@ msgstr "MSpline"
 #: KSeExprUI/ExprColorCurve.cpp:445
 msgctxt "ExprColorCurve|"
 msgid "&Expand..."
-msgstr ""
+msgstr "&Ausklappen …"
 
 #: KSeExprUI/ExprColorCurve.cpp:487
 #, qt-format
@@ -1320,12 +1312,12 @@ msgstr "Bilder (*.tif *.tx *.jpg *.ptx *.png)"
 #: KSeExprUI/ExprControl.cpp:488
 msgctxt "CurveControl|"
 msgid "Pos:"
-msgstr ""
+msgstr "Pos:"
 
 #: KSeExprUI/ExprControl.cpp:488
 msgctxt "CurveControl|"
 msgid "Val:"
-msgstr ""
+msgstr "Wert:"
 
 #: KSeExprUI/ExprControl.cpp:488
 msgctxt "CurveControl|"
@@ -1335,12 +1327,12 @@ msgstr ""
 #: KSeExprUI/ExprControl.cpp:512
 msgctxt "CCurveControl|"
 msgid "Pos:"
-msgstr ""
+msgstr "Pos:"
 
 #: KSeExprUI/ExprControl.cpp:512
 msgctxt "CCurveControl|"
 msgid "Val:"
-msgstr ""
+msgstr "Wert:"
 
 #: KSeExprUI/ExprControl.cpp:512
 msgctxt "CCurveControl|"
@@ -1387,7 +1379,7 @@ msgstr "Linear"
 #: KSeExprUI/ExprCurve.cpp:324
 msgctxt "ExprCurve|"
 msgid "Smooth"
-msgstr ""
+msgstr "Glättung"
 
 #: KSeExprUI/ExprCurve.cpp:325
 msgctxt "ExprCurve|"
@@ -1402,7 +1394,7 @@ msgstr "MSpline"
 #: KSeExprUI/ExprCurve.cpp:347
 msgctxt "ExprCurve|"
 msgid "&Expand..."
-msgstr ""
+msgstr "&Ausklappen …"
 
 #: KSeExprUI/ExprCurve.cpp:390 KSeExprUI/ExprCurve.cpp:399
 #, qt-format
